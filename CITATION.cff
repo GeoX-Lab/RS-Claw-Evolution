@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "RS-Claw-Evolution: Environment-Feedback-Driven Evolution for Lightweight Remote Sensing Agents in Long-Horizon Tasks"
+abstract: "Code for a three-stage environment-feedback-driven evolution framework (interaction, experience and decision evolution) for lightweight remote sensing agents on long-horizon tool-use tasks."
+authors:
+  - family-names: Ouyang
+    given-names: Kai
+  - family-names: Hou
+    given-names: Dongyang
+  - family-names: Liu
+    given-names: Liangtian
+  - family-names: Wang
+    given-names: Zeyuan
+  - family-names: Li
+    given-names: Ziyu
+  - family-names: Liu
+    given-names: Chengfu
+  - family-names: Tang
+    given-names: Zichao
+  - family-names: Cui
+    given-names: Xuezhi
+  - family-names: Ouyang
+    given-names: Shengwu
+  - family-names: Yang
+    given-names: Wentao
+  - family-names: Yu
+    given-names: Hanwen
+  - family-names: Li
+    given-names: Haifeng
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/GeoX-Lab/RS-Claw-Evolution"
+identifiers:
+  - type: doi
+    value: 10.1109/TGRS.2026.3755937
+keywords:
+  - remote sensing agents
+  - tool use
+  - reinforcement learning
+  - code-as-action
+  - long-horizon tasks

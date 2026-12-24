@@ -1,0 +1,30 @@
+# Core agent runtime (skills_agent + agent/tools)
+openai>=1.40
+httpx>=0.27
+fastmcp>=0.4          # tool registration decorator used by agent/tools/*.py
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+Pillow>=10.0
+opencv-python-headless>=4.8
+scikit-image>=0.22
+matplotlib>=3.7
+statsmodels>=0.14
+ruptures>=0.4
+
+# Geospatial stack: prefer conda-forge (gdal, rasterio, pyproj built against the same PROJ/GDAL)
+#   conda install -c conda-forge gdal rasterio pyproj
+rasterio>=1.3
+gdal>=3.6
+
+# SFT / RL data pipeline
+pyarrow>=14.0         # parquet SFT data
+torch>=2.2            # imported by the rollout/reward servers
+tensorboard>=2.15     # training logs written by the launchers
+
+# Rollout / reward servers (training/)
+fastapi>=0.110
+uvicorn>=0.29
+
+# Optional: only imported when installed (LLM call tracing in run_agent.py)
+langsmith>=0.1
